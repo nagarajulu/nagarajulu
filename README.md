@@ -3,7 +3,7 @@
 **Senior Software & Distributed Systems Engineer** · **Independent Security Researcher**  
 *Seattle, WA · Claude Certified Architect Foundations · Distributed Systems, Runtime Information-Flow Control (IFC) & Model Context Protocol (MCP) Security*
 
-[![GitHub — mcp-cage](https://img.shields.io/badge/Featured%20Project-mcp--cage%20v0.4.3-1f6feb?style=flat-square&logo=github)](https://github.com/nagarajulu/mcp-cage)
+[![GitHub — mcp-cage](https://img.shields.io/badge/Featured%20Project-mcp--cage%20v0.4.4-1f6feb?style=flat-square&logo=github)](https://github.com/nagarajulu/mcp-cage)
 [![PyPI — mcp-cage](https://img.shields.io/pypi/v/mcp-cage.svg?style=flat-square)](https://pypi.org/project/mcp-cage/)
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
@@ -21,16 +21,16 @@ I design and build high-assurance distributed systems, deterministic runtime sec
 
 ### Featured Open-Source Projects & Applications
 
-#### 1. 🛡️ [`mcp-cage`](https://github.com/nagarajulu/mcp-cage) (`v0.4.3`) — Zero-Code Wire & Native-Hook Security Firewall for AI Coding Agents & MCP
+#### 1. 🛡️ [`mcp-cage`](https://github.com/nagarajulu/mcp-cage) (`v0.4.4`) — Zero-Code Wire & Native-Hook Security Firewall for AI Coding Agents & MCP
 > *"Gitleaks + Little Snitch for AI Coding Agents"* — **100% Python 3.10+ Standard Library · Zero External Dependencies**  
 > 🌐 **Live Interactive Sandbox & Config Generator:** [**`https://nagarajulu.github.io/mcp-cage/`**](https://nagarajulu.github.io/mcp-cage/) · 📦 **PyPI:** [**`pip install mcp-cage`**](https://pypi.org/project/mcp-cage/) · 💻 **GitHub:** [**`https://github.com/nagarajulu/mcp-cage`**](https://github.com/nagarajulu/mcp-cage)
 
 Modern AI coding agents regularly encounter the **Lethal Trifecta** (private credential access + untrusted external content ingestion + external network/shell actuation). **`mcp-cage`** enforces deterministic, non-bypassable security boundaries outside the LLM context window across both **Plane A (`stdio` MCP JSON-RPC 2.0 Wire Proxy)** and **Plane B (Native Agent Lifecycle Hooks)**:
 
-- **Cross-Process Bidirectional Secret Vault & Destination-Bound FPE (`SQLite WAL`):** Scrubs 11+ secret classes on the wire into `<MCP_REDACTED_...>` / format-preserving tokens before they enter the LLM context window, blocking cross-process exfiltration and confused-deputy secret oracles.
+- **Cross-Process Bidirectional Secret Vault & Destination-Bound FPE (`SQLite WAL`):** Scrubs 18+ secret classes (incl. GCP, HuggingFace, Groq, GitLab, npm, PyPI & Slack webhooks) on the wire into `<MCP_REDACTED_...>` / format-preserving tokens before they enter the LLM context window, blocking cross-process exfiltration and confused-deputy secret oracles.
 - **Dual-Lattice Wire-DIFC, Line-Span WAL Provenance & MELON Attribution:** Tracks monotonic session `(Integrity, Confidentiality)` state via atomic `BEGIN IMMEDIATE` transactions, isolates untrusted line spans in `CLAUDE.md`/`.cursorrules`/`MEMORY.md` (`PersistentLineSpanProvenance`), arrests `OverServe` ($93.88\times$) polling loops (`CausalStateProgressGovernor`), and provides 5-minute scoped workspace edit leases.
 - **34-Mechanism Empirical CWE Parameter Firewall:** Zero-config wire guards blocking runtime endpoint repointing (`GHSA-rvjm-7hvp-f868`), embedded POSIX command substitution (`CWE-78`), REST path/delimiter smuggling (`CWE-22`), CLI flag & `git::ext::` transport injection (`CWE-88`), comment-split SQLi/Cypher/NoSQLi (`CWE-89`/`CWE-943`), Python sandbox escapes & SSTI (`CWE-94`/`CWE-1336`), XXE (`CWE-611`), pickle/YAML deserialization (`CWE-502`), and cloud metadata/IPv6-mapped loopback SSRF (`CWE-918`).
-- **7-Vector Agent Skill & Rule Static + AST Auditor (`mcp-cage audit-skills`) & Kernel Sandbox Compiler (`mcp-cage compile-sandbox`):** Statically scans `SKILL.md`, `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and companion `scripts/*.py` (via Python `ast.parse()`) for Unicode Tag smuggling (`CVE-2021-42574`), markdown image beacons, capability drift, and persistence backdoors (`CVE-2025-53773`), and compiles macOS Seatbelt SBPL / Linux Landlock profiles.
+- **7-Vector Agent Skill & Rule Static + AST Auditor (`mcp-cage audit-skills`) & Kernel Sandbox Compiler (`mcp-cage compile-sandbox`):** Statically scans `SKILL.md`, `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and companion `scripts/*.py` (via Python `ast.parse()`) for Unicode Tag smuggling (`CVE-2021-42574`), markdown image beacons, capability drift, and persistence backdoors (`CVE-2025-53773`), compiles macOS Seatbelt SBPL / Linux Landlock profiles, auto-discovers & wraps 14+ IDE/CLI configs (`mcp-cage protect --discover-host --profile local-dev`), and runs live OWASP MCP/Agentic Top 10 posture audits (`mcp-cage compliance-report`).
 
 ---
 
