@@ -5,9 +5,11 @@
 
 [![GitHub — mcp-cage](https://img.shields.io/badge/Featured%20Project-mcp--cage%20v0.4.4-1f6feb?style=flat-square&logo=github)](https://github.com/nagarajulu/mcp-cage)
 [![PyPI — mcp-cage](https://img.shields.io/pypi/v/mcp-cage.svg?style=flat-square)](https://pypi.org/project/mcp-cage/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642291.svg)](https://doi.org/10.5281/zenodo.24642291)
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
-<!-- Uncomment on Preprint Launch Day: [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--4269--0169-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-4269-0169) -->
+[![AI Security Primer](https://img.shields.io/badge/📖%20AI%20Security%20Primer-160%20Pages%20%C2%B7%2025%20Labs-0969da?style=flat-square)](https://nagarajulu.github.io/ai-security-primer/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--4269--0169-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-4269-0169)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nagarajulu-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nagarajulu/)
 [![KineticBloom](https://img.shields.io/badge/🌱%20KineticBloom-kineticbloom.org-10b981?style=flat-square)](https://github.com/nagarajulu/kinetic-bloom)
 
@@ -23,7 +25,7 @@ I design and build high-assurance distributed systems, deterministic runtime sec
 
 #### 1. 🛡️ [`mcp-cage`](https://github.com/nagarajulu/mcp-cage) (`v0.4.4`) — Zero-Code Wire & Native-Hook Security Firewall for AI Coding Agents & MCP
 > *"Gitleaks + Little Snitch for AI Coding Agents"* — **100% Python 3.10+ Standard Library · Zero External Dependencies**  
-> 🌐 **Live Interactive Sandbox & Config Generator:** [**`https://nagarajulu.github.io/mcp-cage/`**](https://nagarajulu.github.io/mcp-cage/) · 📦 **PyPI:** [**`pip install mcp-cage`**](https://pypi.org/project/mcp-cage/) · 💻 **GitHub:** [**`https://github.com/nagarajulu/mcp-cage`**](https://github.com/nagarajulu/mcp-cage)
+> 📄 **WIRE-DIFC Paper:** [**`DOI: 10.5281/zenodo.24642291`**](https://doi.org/10.5281/zenodo.24642291) · 🌐 **Live Sandbox:** [**`nagarajulu.github.io/mcp-cage`**](https://nagarajulu.github.io/mcp-cage/) · 📦 **PyPI:** [**`pip install mcp-cage`**](https://pypi.org/project/mcp-cage/) · 💻 **GitHub:** [**`nagarajulu/mcp-cage`**](https://github.com/nagarajulu/mcp-cage)
 
 Modern AI coding agents regularly encounter the **Lethal Trifecta** (private credential access + untrusted external content ingestion + external network/shell actuation). **`mcp-cage`** enforces deterministic, non-bypassable security boundaries outside the LLM context window across both **Plane A (`stdio` MCP JSON-RPC 2.0 Wire Proxy)** and **Plane B (Native Agent Lifecycle Hooks)**:
 
@@ -34,7 +36,19 @@ Modern AI coding agents regularly encounter the **Lethal Trifecta** (private cre
 
 ---
 
-#### 2. 🌱 [`kinetic-bloom`](https://github.com/nagarajulu/kinetic-bloom) — 10-Minute Home Movement & Primitive Reflex Co-Regulation Companion
+#### 2. 📖 [`ai-security-primer`](https://github.com/nagarajulu/ai-security-primer) (`v1.0`) — The AI Security Primer: Security Fundamentals, AI & Agentic Breaches, and Defenses
+> *A free, vendor-neutral, diagram-first study guide & lab suite (`CC BY 4.0` content · `MIT` code)*  
+> 🌐 **Interactive Web Reader + Vector PDF Export:** [**`https://nagarajulu.github.io/ai-security-primer/`**](https://nagarajulu.github.io/ai-security-primer/) · 💻 **GitHub:** [**`https://github.com/nagarajulu/ai-security-primer`**](https://github.com/nagarajulu/ai-security-primer)
+
+A complete 9-part engineering reference (**160 reviewed pages · 25 hands-on Break-and-Fix labs**) mapping modern LLM, RAG, and MCP/agentic vulnerabilities directly back to foundational systems security principles (*code/data collapse, confused deputies, least privilege, unchecked egress, and supply-chain trust*):
+
+- **End-to-End 9-Part Curriculum:** Covers security fundamentals (CIA, threat modeling, IFC, sandboxing), LLM & MCP internals, why AI breaks classical boundaries (*Lethal Trifecta* & Rule of Two), real-world breach post-mortems with attack-sequence diagrams, defense architectures, and production checklists.
+- **25 Offline Break-and-Fix Labs (`labs/`):** Hands-on, reproducible exercises where engineers first exploit an insecure AI/MCP workflow and then implement and verify the deterministic fix.
+- **Standards Crosswalk & Interactive Reader:** Maps every attack and defense across **OWASP Top 10 for LLM & Agentic Applications**, **MITRE ATLAS**, and **NIST AI RMF**, published as a searchable static web reader with light/dark mode and single-page or whole-Part vector PDF export.
+
+---
+
+#### 3. 🌱 [`kinetic-bloom`](https://github.com/nagarajulu/kinetic-bloom) — 10-Minute Home Movement & Primitive Reflex Co-Regulation Companion
 > 🌐 **Live Web Application:** [**`https://kineticbloom.org`**](https://kineticbloom.org) · 💻 **GitHub:** [**`https://github.com/nagarajulu/kinetic-bloom`**](https://github.com/nagarajulu/kinetic-bloom)
 
 A privacy-first, offline-capable progressive web application (React 19, TypeScript, TailwindCSS, WCAG 2.2 AA) built for parents, caregivers, and pediatric occupational therapists to support neurodivergent children (Autism Levels 1–3, ADHD, Sensory Processing Differences, and developmental dyspraxia):
