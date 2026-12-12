@@ -3,9 +3,10 @@
 **Senior Software & Distributed Systems Engineer** · **Independent Security Researcher**  
 *Seattle, WA · Claude Certified Architect Foundations · Distributed Systems, Runtime Information-Flow Control (IFC) & Model Context Protocol (MCP) Security*
 
-[![GitHub — mcp-cage](https://img.shields.io/badge/Featured%20Project-mcp--cage%20v0.4.4-1f6feb?style=flat-square&logo=github)](https://github.com/nagarajulu/mcp-cage)
+[![GitHub — mcp-cage](https://img.shields.io/badge/Featured%20Project-mcp--cage%20v0.4.5-1f6feb?style=flat-square&logo=github)](https://github.com/nagarajulu/mcp-cage)
 [![PyPI — mcp-cage](https://img.shields.io/pypi/v/mcp-cage.svg?style=flat-square)](https://pypi.org/project/mcp-cage/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642291.svg)](https://doi.org/10.5281/zenodo.24642291)
+[![SSRN Paper](https://img.shields.io/badge/SSRN-Abstract%207766138-0f766e?style=flat-square)](https://papers.ssrn.com/abstract=7766138)
 [![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-16%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
@@ -24,9 +25,9 @@ I design and build high-assurance distributed systems, deterministic runtime sec
 
 ### Featured Open-Source Projects & Applications
 
-#### 1. 🛡️ [`mcp-cage`](https://github.com/nagarajulu/mcp-cage) (`v0.4.4`) — Zero-Code Wire & Native-Hook Security Firewall for AI Coding Agents & MCP
+#### 1. 🛡️ [`mcp-cage`](https://github.com/nagarajulu/mcp-cage) (`v0.4.5`) — Zero-Code Wire & Native-Hook Security Firewall for AI Coding Agents & MCP
 > *"Gitleaks + Little Snitch for AI Coding Agents"* — **100% Python 3.10+ Standard Library · Zero External Dependencies**  
-> 📄 **WIRE-DIFC Paper:** [**`DOI: 10.5281/zenodo.24642291`**](https://doi.org/10.5281/zenodo.24642291) · 🌐 **Live Sandbox:** [**`nagarajulu.github.io/mcp-cage`**](https://nagarajulu.github.io/mcp-cage/) · 📦 **PyPI:** [**`pip install mcp-cage`**](https://pypi.org/project/mcp-cage/) · 💻 **GitHub:** [**`nagarajulu/mcp-cage`**](https://github.com/nagarajulu/mcp-cage)
+> 📄 **WIRE-DIFC Paper:** [**`DOI: 10.5281/zenodo.24642291`**](https://doi.org/10.5281/zenodo.24642291) · [**`SSRN: 7766138`**](https://papers.ssrn.com/abstract=7766138) · 🌐 **Live Sandbox:** [**`nagarajulu.github.io/mcp-cage`**](https://nagarajulu.github.io/mcp-cage/) · 📦 **PyPI:** [**`pip install mcp-cage`**](https://pypi.org/project/mcp-cage/) · 💻 **GitHub:** [**`nagarajulu/mcp-cage`**](https://github.com/nagarajulu/mcp-cage)
 
 Modern AI coding agents regularly encounter the **Lethal Trifecta** (private credential access + untrusted external content ingestion + external network/shell actuation). **`mcp-cage`** enforces deterministic, non-bypassable security boundaries outside the LLM context window across both **Plane A (`stdio` MCP JSON-RPC 2.0 Wire Proxy)** and **Plane B (Native Agent Lifecycle Hooks)**:
 
