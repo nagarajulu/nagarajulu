@@ -11,6 +11,8 @@
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
 [![AI Security Primer](https://img.shields.io/badge/📖%20AI%20Security%20Primer-160%20Pages%20%C2%B7%2025%20Labs-0969da?style=flat-square)](https://nagarajulu.github.io/ai-security-primer/)
+[![Researcher Homepage](https://img.shields.io/badge/🌐%20Homepage-aerakoni.org-0f4c81?style=flat-square)](https://aerakoni.org/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Nagarajulu%20Aerakoni-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=cLR5uyIAAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--4269--0169-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-4269-0169)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nagarajulu-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nagarajulu/)
 [![KineticBloom](https://img.shields.io/badge/🌱%20KineticBloom-kineticbloom.org-10b981?style=flat-square)](https://github.com/nagarajulu/kinetic-bloom)
