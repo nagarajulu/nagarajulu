@@ -7,7 +7,7 @@
 [![PyPI — mcp-cage](https://img.shields.io/pypi/v/mcp-cage.svg?style=flat-square)](https://pypi.org/project/mcp-cage/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642291.svg)](https://doi.org/10.5281/zenodo.24642291)
 [![SSRN Paper](https://img.shields.io/badge/SSRN-Abstract%207766138-0f766e?style=flat-square)](https://papers.ssrn.com/abstract=7766138)
-[![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-21%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
+[![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-23%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
 [![AI Security Primer](https://img.shields.io/badge/📖%20AI%20Security%20Primer-160%20Pages%20%C2%B7%2025%20Labs-0969da?style=flat-square)](https://nagarajulu.github.io/ai-security-primer/)
@@ -63,9 +63,9 @@ A privacy-first, offline-capable progressive web application (React 19, TypeScri
 
 ### Published Security Advisories
 
-Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories across AI/MCP ecosystems and TLS/DNS/network infrastructure (**21 published GHSAs**: 2 Critical, 7 High, 10 Medium, 2 Low):
+Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories across AI/MCP ecosystems and TLS/DNS/network infrastructure (**23 published GHSAs**: 2 Critical, 9 High, 10 Medium, 2 Low):
 
-#### AI & Model Context Protocol (MCP) Security (`13`)
+#### AI & Model Context Protocol (MCP) Security (`14`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
 | :--- | :--- | :--- | :--- |
 | [`GHSA-rvjm-7hvp-f868`](https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-rvjm-7hvp-f868) | `datalayer/jupyter-mcp-server` | **Critical (9.6)** | `CWE-862`, `CWE-918`, `CWE-942` |
@@ -73,6 +73,7 @@ Credited independent security disclosures (`@nagarajulu`) officially published v
 | [`GHSA-c583-5mg8-qmwc`](https://github.com/lgazo/drawio-mcp-server/security/advisories/GHSA-c583-5mg8-qmwc) | `lgazo/drawio-mcp-server` | **High (8.3)** | `CWE-346`, `CWE-1385` |
 | [`GHSA-fpff-ph4c-32c8`](https://github.com/zcaceres/fetch-mcp/security/advisories/GHSA-fpff-ph4c-32c8) | `zcaceres/fetch-mcp` | **High (7.5)** | `CWE-367`, `CWE-918` |
 | [`GHSA-qcqc-f354-xx2c`](https://github.com/cisco-open/network-sketcher/security/advisories/GHSA-qcqc-f354-xx2c) | `cisco-open/network-sketcher` | **High (7.4)** | `CWE-22`, `CWE-88` |
+| [`GHSA-45fv-p57j-w2qf`](https://github.com/pamosima/network-mcp-docker-suite/security/advisories/GHSA-45fv-p57j-w2qf) | `pamosima/network-mcp-docker-suite` | **High (7.1)** | `CWE-20`, `CWE-22`, `CWE-285` |
 | [`GHSA-29pg-v242-fjjq`](https://github.com/INFOKOM-KI/Wazuh-MCP-Server/security/advisories/GHSA-29pg-v242-fjjq) | `INFOKOM-KI/Wazuh-MCP-Server` | Medium (6.5) | `CWE-22`, `CWE-73`, `CWE-200` |
 | [`GHSA-45jx-7m7g-3wx9`](https://github.com/icoretech/warden-mcp/security/advisories/GHSA-45jx-7m7g-3wx9) | `icoretech/warden-mcp` | Medium (6.5) | `CWE-200`, `CWE-863` |
 | [`GHSA-m6gx-9rvr-xgjg`](https://github.com/buggregator/server/security/advisories/GHSA-m6gx-9rvr-xgjg) | `buggregator/server` | Medium (6.4) | `CWE-918` |
@@ -82,10 +83,11 @@ Credited independent security disclosures (`@nagarajulu`) officially published v
 | [`GHSA-m7rc-5c8j-747x`](https://github.com/patrickchugh/terravision/security/advisories/GHSA-m7rc-5c8j-747x) | `patrickchugh/terravision` | Low | `CWE-22`, `CWE-78`, `CWE-88`, `CWE-200` |
 | [`GHSA-x3cv-wcmc-vxf2`](https://github.com/markrai/scrumboy/security/advisories/GHSA-x3cv-wcmc-vxf2) | `markrai/scrumboy` | Low (3.0) | `CWE-918` |
 
-#### Network, TLS & DNS Security (`8`)
+#### Network, TLS & DNS Security (`9`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
 | :--- | :--- | :--- | :--- |
 | [`GHSA-37w2-qqmw-fjcw`](https://github.com/tg123/sshpiper/security/advisories/GHSA-37w2-qqmw-fjcw) | `tg123/sshpiper` | **Critical (9.0)** | `CWE-287`, `CWE-636` |
+| [`GHSA-3w36-v2mx-qw5j`](https://github.com/libp2p/go-libp2p/security/advisories/GHSA-3w36-v2mx-qw5j) | `libp2p/go-libp2p` | **High (7.5)** | `CWE-400`, `CWE-672` |
 | [`GHSA-p7jm-gw78-6hwm`](https://github.com/wangwanjie/gately/security/advisories/GHSA-p7jm-gw78-6hwm) | `wangwanjie/gately` | **High (7.5)** | `CWE-400`, `CWE-770` |
 | [`GHSA-678q-mq3q-jm96`](https://github.com/SenseUnit/dumbproxy/security/advisories/GHSA-678q-mq3q-jm96) | `SenseUnit/dumbproxy` | **High (7.4)** | `CWE-295` |
 | [`GHSA-x65j-4fx6-g975`](https://github.com/folbricht/routedns/security/advisories/GHSA-x65j-4fx6-g975) | `folbricht/routedns` | **High (7.4)** | `CWE-295`, `CWE-297` |
