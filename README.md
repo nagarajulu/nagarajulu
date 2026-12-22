@@ -7,7 +7,7 @@
 [![PyPI — mcp-cage](https://img.shields.io/pypi/v/mcp-cage.svg?style=flat-square)](https://pypi.org/project/mcp-cage/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642291.svg)](https://doi.org/10.5281/zenodo.24642291)
 [![SSRN Paper](https://img.shields.io/badge/SSRN-Abstract%207766138-0f766e?style=flat-square)](https://papers.ssrn.com/abstract=7766138)
-[![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-23%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
+[![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-24%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
 [![AI Security Primer](https://img.shields.io/badge/📖%20AI%20Security%20Primer-160%20Pages%20%C2%B7%2025%20Labs-0969da?style=flat-square)](https://nagarajulu.github.io/ai-security-primer/)
@@ -65,7 +65,7 @@ A privacy-first, offline-capable progressive web application (React 19, TypeScri
 
 ### Published Security Advisories
 
-Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories across AI/MCP ecosystems and TLS/DNS/network infrastructure (**23 published GHSAs**: 2 Critical, 9 High, 10 Medium, 2 Low):
+Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories across AI/MCP ecosystems and TLS/DNS/network infrastructure (**24 published GHSAs**: 2 Critical, 9 High, 11 Medium, 2 Low):
 
 #### AI & Model Context Protocol (MCP) Security (`14`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
@@ -85,7 +85,7 @@ Credited independent security disclosures (`@nagarajulu`) officially published v
 | [`GHSA-m7rc-5c8j-747x`](https://github.com/patrickchugh/terravision/security/advisories/GHSA-m7rc-5c8j-747x) | `patrickchugh/terravision` | Low | `CWE-22`, `CWE-78`, `CWE-88`, `CWE-200` |
 | [`GHSA-x3cv-wcmc-vxf2`](https://github.com/markrai/scrumboy/security/advisories/GHSA-x3cv-wcmc-vxf2) | `markrai/scrumboy` | Low (3.0) | `CWE-918` |
 
-#### Network, TLS & DNS Security (`9`)
+#### Network, TLS & DNS Security (`10`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
 | :--- | :--- | :--- | :--- |
 | [`GHSA-37w2-qqmw-fjcw`](https://github.com/tg123/sshpiper/security/advisories/GHSA-37w2-qqmw-fjcw) | `tg123/sshpiper` | **Critical (9.0)** | `CWE-287`, `CWE-636` |
@@ -97,6 +97,7 @@ Credited independent security disclosures (`@nagarajulu`) officially published v
 | [`GHSA-m3gm-52c8-gq43`](https://github.com/folbricht/routedns/security/advisories/GHSA-m3gm-52c8-gq43) | `folbricht/routedns` | Medium (5.9) | `CWE-345`, `CWE-347` |
 | [`GHSA-h6h5-6qp6-4f33`](https://github.com/tg123/sshpiper/security/advisories/GHSA-h6h5-6qp6-4f33) | `tg123/sshpiper` | Medium (5.3) | `CWE-125`, `CWE-248`, `CWE-789` |
 | [`GHSA-689v-hjff-432m`](https://github.com/dorianverlaine/pingclair/security/advisories/GHSA-689v-hjff-432m) | `dorianverlaine/pingclair` | Medium (4.8) | `CWE-345`, `CWE-444`, `CWE-863` |
+| [`GHSA-4mqw-68xc-fp79`](https://github.com/projectcontour/contour/security/advisories/GHSA-4mqw-68xc-fp79) | `projectcontour/contour` | Medium (4.3) | `CWE-20` |
 
 *Additional responsible disclosures are currently under coordinated vendor remediation.*
 
