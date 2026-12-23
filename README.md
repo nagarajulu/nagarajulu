@@ -7,7 +7,7 @@
 [![PyPI — mcp-cage](https://img.shields.io/pypi/v/mcp-cage.svg?style=flat-square)](https://pypi.org/project/mcp-cage/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642291.svg)](https://doi.org/10.5281/zenodo.24642291)
 [![SSRN Paper](https://img.shields.io/badge/SSRN-Abstract%207766138-0f766e?style=flat-square)](https://papers.ssrn.com/abstract=7766138)
-[![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-24%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
+[![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-25%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
 [![AI Security Primer](https://img.shields.io/badge/📖%20AI%20Security%20Primer-160%20Pages%20%C2%B7%2025%20Labs-0969da?style=flat-square)](https://nagarajulu.github.io/ai-security-primer/)
@@ -65,9 +65,9 @@ A privacy-first, offline-capable progressive web application (React 19, TypeScri
 
 ### Published Security Advisories
 
-Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories across AI/MCP ecosystems and TLS/DNS/network infrastructure (**24 published GHSAs**: 2 Critical, 9 High, 11 Medium, 2 Low):
+Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories across AI/MCP ecosystems and TLS/DNS/network infrastructure (**25 published GHSAs**: 2 Critical, 9 High, 12 Medium, 2 Low):
 
-#### AI & Model Context Protocol (MCP) Security (`14`)
+#### AI & Model Context Protocol (MCP) Security (`15`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
 | :--- | :--- | :--- | :--- |
 | [`GHSA-rvjm-7hvp-f868`](https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-rvjm-7hvp-f868) | `datalayer/jupyter-mcp-server` | **Critical (9.6)** | `CWE-862`, `CWE-918`, `CWE-942` |
@@ -81,6 +81,7 @@ Credited independent security disclosures (`@nagarajulu`) officially published v
 | [`GHSA-m6gx-9rvr-xgjg`](https://github.com/buggregator/server/security/advisories/GHSA-m6gx-9rvr-xgjg) | `buggregator/server` | Medium (6.4) | `CWE-918` |
 | [`GHSA-chxw-mx4j-gf5m`](https://github.com/customermates/customermates/security/advisories/GHSA-chxw-mx4j-gf5m) | `customermates/customermates` | Medium (5.4) | `CWE-79` |
 | [`GHSA-r998-943j-x5rg`](https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-r998-943j-x5rg) | `oaslananka/kicad-mcp-pro` | Medium (5.2) | `CWE-22` |
+| [`GHSA-6rqg-r9wj-92j9`](https://github.com/OpenOSINT/OpenOSINT/security/advisories/GHSA-6rqg-r9wj-92j9) | `OpenOSINT/OpenOSINT` | Medium (4.8) | `CWE-22`, `CWE-73`, `CWE-88` |
 | [`GHSA-98j6-f84w-wq7v`](https://github.com/buildswithpaul/Frappe_Assistant_Core/security/advisories/GHSA-98j6-f84w-wq7v) | `buildswithpaul/Frappe_Assistant_Core` | Medium (4.3) | `CWE-200`, `CWE-639`, `CWE-863` |
 | [`GHSA-m7rc-5c8j-747x`](https://github.com/patrickchugh/terravision/security/advisories/GHSA-m7rc-5c8j-747x) | `patrickchugh/terravision` | Low | `CWE-22`, `CWE-78`, `CWE-88`, `CWE-200` |
 | [`GHSA-x3cv-wcmc-vxf2`](https://github.com/markrai/scrumboy/security/advisories/GHSA-x3cv-wcmc-vxf2) | `markrai/scrumboy` | Low (3.0) | `CWE-918` |
