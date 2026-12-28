@@ -8,6 +8,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642291.svg)](https://doi.org/10.5281/zenodo.24642291)
 [![SSRN Paper](https://img.shields.io/badge/SSRN-Abstract%207766138-0f766e?style=flat-square)](https://papers.ssrn.com/abstract=7766138)
 [![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-27%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
+[![Assigned CVEs](https://img.shields.io/badge/Assigned%20CVEs-4%20Published-b91c1c?style=flat-square)](https://github.com/nagarajulu#published-security-advisories)
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
 [![AI Security Primer](https://img.shields.io/badge/📖%20AI%20Security%20Primer-160%20Pages%20%C2%B7%2025%20Labs-0969da?style=flat-square)](https://nagarajulu.github.io/ai-security-primer/)
@@ -35,7 +36,7 @@ Modern AI coding agents regularly encounter the **Lethal Trifecta** (private cre
 
 - **Cross-Process Bidirectional Secret Vault & Leaf-Level JSON Scrubbing (`SQLite WAL`):** Scrubs 18+ secret classes across `tools/call`, `resources/read`, `prompts/get`, and nested JSON leaves into `<MCP_REDACTED_...>` / destination-bound FPE tokens before they enter the LLM context window, blocking untrusted rehydration, raw secret egress, and confused-deputy secret oracles.
 - **Dual-Lattice Wire-DIFC, Multi-Tab Session Isolation & Atomic Hash-Chained Audit Ledger:** Tracks monotonic `(Integrity, Confidentiality)` state via `BEGIN IMMEDIATE` WAL transactions (`0o700`/`0o600` POSIX perms) with strict multi-tab Plane A↔B isolation, SHA-256 hash-chained `audit.jsonl`, line-span WAL provenance (`CLAUDE.md`/`.cursorrules`/`MEMORY.md`), reverse-channel `sampling`/`roots`/`elicitation` routing, `OverServe` ($93.88\times$) loop arrest (`CausalStateProgressGovernor`), and 5-minute workspace edit leases.
-- **34-Mechanism Empirical CWE Parameter Firewall:** Zero-config wire guards blocking runtime endpoint repointing (`GHSA-rvjm-7hvp-f868`), embedded POSIX command substitution (`CWE-78`), REST path/delimiter smuggling (`CWE-22`), CLI flag & `git::ext::` transport injection (`CWE-88`), comment-split SQLi/Cypher/NoSQLi (`CWE-89`/`CWE-943`), Python AST sandbox escapes & SSTI (`CWE-94`/`CWE-1336`), XXE (`CWE-611`), pickle/YAML deserialization (`CWE-502`), and octal/hex/CGNAT/NAT64/IPv6 cloud metadata SSRF (`CWE-918`).
+- **34-Mechanism Empirical CWE Parameter Firewall:** Zero-config wire guards blocking runtime endpoint repointing (`GHSA-rvjm-7hvp-f868` / `CVE-2026-160650`), embedded POSIX command substitution (`CWE-78`), REST path/delimiter smuggling (`CWE-22`), CLI flag & `git::ext::` transport injection (`CWE-88`), comment-split SQLi/Cypher/NoSQLi (`CWE-89`/`CWE-943`), Python AST sandbox escapes & SSTI (`CWE-94`/`CWE-1336`), XXE (`CWE-611`), pickle/YAML deserialization (`CWE-502`), and octal/hex/CGNAT/NAT64/IPv6 cloud metadata SSRF (`CWE-918`).
 - **21-Vector Polyglot `audit-server` Cross-File Parity Engine, 7-Vector `audit-skills`, 14-IDE `protect` & Kernel Sandbox Compiler:** Hunts 0-day MCP server sinks across 8 languages (SARIF v2.1.0 + `--auto-patch`), scans `SKILL.md`/`CLAUDE.md`/`scripts/*.py` AST for Unicode smuggling (`CVE-2021-42574`) and capability drift, auto-wraps 14+ IDE/CLI configs (`mcp-cage protect --discover-host --profile local-dev`), compiles hardened macOS Seatbelt SBPL / Linux `bwrap`/Landlock profiles, and runs live OWASP MCP/Agentic Top 10 posture audits (`mcp-cage compliance-report`), verified across 15 regression suites.
 
 ---
@@ -65,14 +66,14 @@ A privacy-first, offline-capable progressive web application (React 19, TypeScri
 
 ### Published Security Advisories
 
-Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories across AI/MCP ecosystems and TLS/DNS/network infrastructure (**27 published GHSAs**: 2 Critical, 9 High, 13 Medium, 3 Low):
+Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories and CVE records across AI/MCP ecosystems and TLS/DNS/network infrastructure (**27 published GHSAs · 4 assigned CVEs**: 2 Critical, 9 High, 13 Medium, 3 Low):
 
 #### AI & Model Context Protocol (MCP) Security (`17`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
 | :--- | :--- | :--- | :--- |
-| [`GHSA-rvjm-7hvp-f868`](https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-rvjm-7hvp-f868) | `datalayer/jupyter-mcp-server` | **Critical (9.6)** | `CWE-862`, `CWE-918`, `CWE-942` |
+| [`GHSA-rvjm-7hvp-f868`](https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-rvjm-7hvp-f868) · [`CVE-2026-160650`](https://www.cve.org/CVERecord?id=CVE-2026-160650) | `datalayer/jupyter-mcp-server` | **Critical (9.6)** | `CWE-862`, `CWE-918`, `CWE-942` |
 | [`GHSA-8qqg-v359-7gf6`](https://github.com/ascending-llc/jarvis-registry/security/advisories/GHSA-8qqg-v359-7gf6) | `ascending-llc/jarvis-registry` | **High (8.5)** | `CWE-918` |
-| [`GHSA-c583-5mg8-qmwc`](https://github.com/lgazo/drawio-mcp-server/security/advisories/GHSA-c583-5mg8-qmwc) | `lgazo/drawio-mcp-server` | **High (8.3)** | `CWE-346`, `CWE-1385` |
+| [`GHSA-c583-5mg8-qmwc`](https://github.com/lgazo/drawio-mcp-server/security/advisories/GHSA-c583-5mg8-qmwc) · [`CVE-2026-160652`](https://www.cve.org/CVERecord?id=CVE-2026-160652) | `lgazo/drawio-mcp-server` | **High (8.3)** | `CWE-346`, `CWE-1385` |
 | [`GHSA-fpff-ph4c-32c8`](https://github.com/zcaceres/fetch-mcp/security/advisories/GHSA-fpff-ph4c-32c8) | `zcaceres/fetch-mcp` | **High (7.5)** | `CWE-367`, `CWE-918` |
 | [`GHSA-qcqc-f354-xx2c`](https://github.com/cisco-open/network-sketcher/security/advisories/GHSA-qcqc-f354-xx2c) | `cisco-open/network-sketcher` | **High (7.4)** | `CWE-22`, `CWE-88` |
 | [`GHSA-45fv-p57j-w2qf`](https://github.com/pamosima/network-mcp-docker-suite/security/advisories/GHSA-45fv-p57j-w2qf) | `pamosima/network-mcp-docker-suite` | **High (7.1)** | `CWE-20`, `CWE-22`, `CWE-285` |
@@ -91,8 +92,8 @@ Credited independent security disclosures (`@nagarajulu`) officially published v
 #### Network, TLS & DNS Security (`10`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
 | :--- | :--- | :--- | :--- |
-| [`GHSA-37w2-qqmw-fjcw`](https://github.com/tg123/sshpiper/security/advisories/GHSA-37w2-qqmw-fjcw) | `tg123/sshpiper` | **Critical (9.0)** | `CWE-287`, `CWE-636` |
-| [`GHSA-3w36-v2mx-qw5j`](https://github.com/libp2p/go-libp2p/security/advisories/GHSA-3w36-v2mx-qw5j) | `libp2p/go-libp2p` | **High (7.5)** | `CWE-400`, `CWE-672` |
+| [`GHSA-37w2-qqmw-fjcw`](https://github.com/tg123/sshpiper/security/advisories/GHSA-37w2-qqmw-fjcw) · [`CVE-2026-160651`](https://www.cve.org/CVERecord?id=CVE-2026-160651) | `tg123/sshpiper` | **Critical (9.0)** | `CWE-287`, `CWE-636` |
+| [`GHSA-3w36-v2mx-qw5j`](https://github.com/libp2p/go-libp2p/security/advisories/GHSA-3w36-v2mx-qw5j) · [`CVE-2026-160653`](https://www.cve.org/CVERecord?id=CVE-2026-160653) | `libp2p/go-libp2p` | **High (7.5)** | `CWE-400`, `CWE-672` |
 | [`GHSA-p7jm-gw78-6hwm`](https://github.com/wangwanjie/gately/security/advisories/GHSA-p7jm-gw78-6hwm) | `wangwanjie/gately` | **High (7.5)** | `CWE-400`, `CWE-770` |
 | [`GHSA-678q-mq3q-jm96`](https://github.com/SenseUnit/dumbproxy/security/advisories/GHSA-678q-mq3q-jm96) | `SenseUnit/dumbproxy` | **High (7.4)** | `CWE-295` |
 | [`GHSA-x65j-4fx6-g975`](https://github.com/folbricht/routedns/security/advisories/GHSA-x65j-4fx6-g975) | `folbricht/routedns` | **High (7.4)** | `CWE-295`, `CWE-297` |
