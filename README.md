@@ -7,7 +7,7 @@
 [![PyPI — mcp-cage](https://img.shields.io/pypi/v/mcp-cage.svg?style=flat-square)](https://pypi.org/project/mcp-cage/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642291.svg)](https://doi.org/10.5281/zenodo.24642291)
 [![SSRN Paper](https://img.shields.io/badge/SSRN-Abstract%207766138-0f766e?style=flat-square)](https://papers.ssrn.com/abstract=7766138)
-[![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-30%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
+[![Published GHSAs](https://img.shields.io/badge/Published%20GHSAs-32%20Credited-dc2626?style=flat-square&logo=github)](https://github.com/nagarajulu#published-security-advisories)
 [![Assigned CVEs](https://img.shields.io/badge/Assigned%20CVEs-8%20Published-b91c1c?style=flat-square)](https://github.com/nagarajulu#published-security-advisories)
 [![Live Interactive Sandbox](https://img.shields.io/badge/🌐%20Interactive%20Web%20Sandbox-nagarajulu.github.io%2Fmcp--cage-06b6d4?style=flat-square)](https://nagarajulu.github.io/mcp-cage/)
 [![CI Status](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml/badge.svg)](https://github.com/nagarajulu/mcp-cage/actions/workflows/ci.yml)
@@ -66,7 +66,7 @@ A privacy-first, offline-capable progressive web application (React 19, TypeScri
 
 ### Published Security Advisories
 
-Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories and CVE records across AI/MCP ecosystems and TLS/DNS/network infrastructure (**30 published GHSAs · 8 assigned CVEs**: 2 Critical, 9 High, 16 Medium, 3 Low):
+Credited independent security disclosures (`@nagarajulu`) officially published via GitHub Security Advisories and CVE records across AI/MCP ecosystems and TLS/DNS/network infrastructure (**32 published GHSAs · 8 assigned CVEs**: 2 Critical, 9 High, 18 Medium, 3 Low):
 
 #### AI & Model Context Protocol (MCP) Security (`18`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
@@ -90,7 +90,7 @@ Credited independent security disclosures (`@nagarajulu`) officially published v
 | [`GHSA-x3cv-wcmc-vxf2`](https://github.com/markrai/scrumboy/security/advisories/GHSA-x3cv-wcmc-vxf2) | `markrai/scrumboy` | Low (3.0) | `CWE-918` |
 | [`GHSA-m7rc-5c8j-747x`](https://github.com/patrickchugh/terravision/security/advisories/GHSA-m7rc-5c8j-747x) | `patrickchugh/terravision` | Low | `CWE-22`, `CWE-78`, `CWE-88`, `CWE-200` |
 
-#### Network, TLS & DNS Security (`12`)
+#### Network, TLS & DNS Security (`14`)
 | Advisory ID | Repository | Severity (CVSS) | CWE Class |
 | :--- | :--- | :--- | :--- |
 | [`GHSA-37w2-qqmw-fjcw`](https://github.com/tg123/sshpiper/security/advisories/GHSA-37w2-qqmw-fjcw) · [`CVE-2026-160651`](https://www.cve.org/CVERecord?id=CVE-2026-160651) | `tg123/sshpiper` | **Critical (9.0)** | `CWE-287`, `CWE-636` |
@@ -100,9 +100,11 @@ Credited independent security disclosures (`@nagarajulu`) officially published v
 | [`GHSA-x65j-4fx6-g975`](https://github.com/folbricht/routedns/security/advisories/GHSA-x65j-4fx6-g975) · [`CVE-2026-160891`](https://www.cve.org/CVERecord?id=CVE-2026-160891) | `folbricht/routedns` | **High (7.4)** | `CWE-295`, `CWE-297` |
 | [`GHSA-rr88-vjwv-87g9`](https://github.com/folbricht/routedns/security/advisories/GHSA-rr88-vjwv-87g9) | `folbricht/routedns` | Medium (6.5) | `CWE-284`, `CWE-863` |
 | [`GHSA-rm69-9xww-2w38`](https://github.com/rqlite/rqlite/security/advisories/GHSA-rm69-9xww-2w38) | `rqlite/rqlite` | Medium (6.5) | `CWE-770`, `CWE-789` |
+| [`GHSA-cpg8-vqh7-46jh`](https://github.com/lestrrat-go/jwx/security/advisories/GHSA-cpg8-vqh7-46jh) | `lestrrat-go/jwx` | Medium (6.5) | `CWE-345`, `CWE-757` |
 | [`GHSA-gq26-r8g4-rfpv`](https://github.com/centrifugal/centrifugo/security/advisories/GHSA-gq26-r8g4-rfpv) | `centrifugal/centrifugo` | Medium (5.9) | `CWE-295`, `CWE-319` |
 | [`GHSA-m3gm-52c8-gq43`](https://github.com/folbricht/routedns/security/advisories/GHSA-m3gm-52c8-gq43) | `folbricht/routedns` | Medium (5.9) | `CWE-345`, `CWE-347` |
 | [`GHSA-h6h5-6qp6-4f33`](https://github.com/tg123/sshpiper/security/advisories/GHSA-h6h5-6qp6-4f33) | `tg123/sshpiper` | Medium (5.3) | `CWE-125`, `CWE-248`, `CWE-789` |
+| [`GHSA-jgr2-mfgh-jg55`](https://github.com/lestrrat-go/jwx/security/advisories/GHSA-jgr2-mfgh-jg55) | `lestrrat-go/jwx` | Medium (5.3) | `CWE-400`, `CWE-770` |
 | [`GHSA-689v-hjff-432m`](https://github.com/dorianverlaine/pingclair/security/advisories/GHSA-689v-hjff-432m) | `dorianverlaine/pingclair` | Medium (4.8) | `CWE-345`, `CWE-444`, `CWE-863` |
 | [`GHSA-4mqw-68xc-fp79`](https://github.com/projectcontour/contour/security/advisories/GHSA-4mqw-68xc-fp79) | `projectcontour/contour` | Medium (4.3) | `CWE-20` |
 
